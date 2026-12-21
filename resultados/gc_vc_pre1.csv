@@ -1,0 +1,65 @@
+VAR Granger Causality/Block Exogeneity Wald Tests,,,
+Date: 12/19/26   Time: 00:06,,,
+Sample: 1996M02 2001M12,,,
+Included observations: 70,,,
+,,,
+,,,
+Dependent variable: DL_PIMP,,,
+,,,
+Excluded,Chi-sq,df,Prob.
+,,,
+DL_PBI, 1.201038,1, 0.2731
+DL_TC, 0.130014,1, 0.7184
+DL_IPC, 0.226196,1, 0.6344
+D_TIB, 0.058848,1, 0.8083
+,,,
+All, 1.498343,4, 0.8269
+,,,
+,,,
+Dependent variable: DL_PBI,,,
+,,,
+Excluded,Chi-sq,df,Prob.
+,,,
+DL_PIMP, 0.046712,1, 0.8289
+DL_TC, 0.004045,1, 0.9493
+DL_IPC, 0.773472,1, 0.3791
+D_TIB, 0.018914,1, 0.8906
+,,,
+All, 0.908928,4, 0.9233
+,,,
+,,,
+Dependent variable: DL_TC,,,
+,,,
+Excluded,Chi-sq,df,Prob.
+,,,
+DL_PIMP, 0.373123,1, 0.5413
+DL_PBI, 0.568371,1, 0.4509
+DL_IPC, 1.595724,1, 0.2065
+D_TIB, 2.513735,1, 0.1129
+,,,
+All, 5.876510,4, 0.2086
+,,,
+,,,
+Dependent variable: DL_IPC,,,
+,,,
+Excluded,Chi-sq,df,Prob.
+,,,
+DL_PIMP, 2.482722,1, 0.1151
+DL_PBI, 1.656540,1, 0.1981
+DL_TC, 0.017155,1, 0.8958
+D_TIB, 1.585573,1, 0.2080
+,,,
+All, 6.042401,4, 0.1960
+,,,
+,,,
+Dependent variable: D_TIB,,,
+,,,
+Excluded,Chi-sq,df,Prob.
+,,,
+DL_PIMP, 0.038591,1, 0.8443
+DL_PBI, 0.083778,1, 0.7722
+DL_TC, 6.729456,1, 0.0095
+DL_IPC, 2.672019,1, 0.1021
+,,,
+All, 10.96260,4, 0.0270
+,,,

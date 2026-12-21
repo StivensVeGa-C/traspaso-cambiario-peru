@@ -1,0 +1,27 @@
+Multiple breakpoint tests,,,
+Bai-Perron tests of L+1 vs. L sequentially determined breaks,,,
+Date: 12/18/26   Time: 13:45,,,
+Sample: 1996M04 2019M12,,,
+Included observations: 285,,,
+Breaking variables: DL_TC DL_TC(-1) DL_TC(-2),,,
+Non-breaking variables: C DL_PIMP DL_PIMP(-1) DL_PIMP(,,,
+        -2) DL_PBI DL_PBI(-1) DL_PBI(-2) D_TIB(-1) D_TIB(-2),,,
+        DL_IPC(-1) DL_IPC(-2),,,
+"Break test options: Trimming 0.15, Max. breaks 3, Sig. level",,,
+        0.05,,,
+,,,
+Sequential F-statistic determined breaks:,,, 1
+,,,
+,,Scaled,Critical
+Break Test  ,F-statistic,F-statistic,Value**
+,,,
+0 vs. 1 *,7.568463,22.70539,13.98
+1 vs. 2,1.676868,5.030603,15.72
+,,,
+* Significant at the 0.05 level.,,,
+"** Bai-Perron (Econometric Journal, 2003) critical values.",,,
+,,,
+Break dates:,,,
+,Sequential,Repartition,
+1,2002M11,2002M11,
+,,,

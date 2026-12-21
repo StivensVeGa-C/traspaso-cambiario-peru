@@ -1,0 +1,19 @@
+Wald Test:,,,
+Equation: EQ_C_INT,,,
+,,,
+Test Statistic,Value,df,Probability
+,,,
+F-statistic, 3.362090,"(3, 341)", 0.0190
+Chi-square, 10.08627, 3, 0.0178
+,,,
+,,,
+"Null Hypothesis: C(13)=0, C(14)=0, C(15)=0",,,
+Null Hypothesis Summary:,,,
+,,,
+Normalized Restriction (= 0),,Value,Std. Err.
+,,,
+C(13),, 0.030326, 0.036763
+C(14),, 0.061558, 0.040750
+C(15),,-0.133564, 0.049031
+,,,
+Restrictions are linear in coefficients.,,,
