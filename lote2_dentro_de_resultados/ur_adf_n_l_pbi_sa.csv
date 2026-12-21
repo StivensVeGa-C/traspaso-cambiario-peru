@@ -1,0 +1,38 @@
+Null Hypothesis: L_PBI_SA has a unit root,,,,
+"Exogenous: Constant, Linear Trend",,,,
+"Lag Length: 3 (Automatic - based on AIC, maxlag=16)",,,,
+,,,,
+,,,t-Statistic,  Prob.*
+,,,,
+Augmented Dickey-Fuller test statistic,,,-2.311815, 0.4260
+Test critical values:,1% level,,-3.983541,
+,5% level,,-3.422252,
+,10% level,,-3.133975,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Augmented Dickey-Fuller Test Equation,,,,
+Dependent Variable: D(L_PBI_SA),,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M05 2026M07,,,,
+Included observations: 363 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+L_PBI_SA(-1),-0.044381,0.019197,-2.311815,0.0214
+D(L_PBI_SA(-1)),0.041138,0.053393,0.770469,0.4415
+D(L_PBI_SA(-2)),-0.237947,0.051183,-4.648983,0.0000
+D(L_PBI_SA(-3)),-0.119076,0.052701,-2.259440,0.0245
+C,0.187392,0.078716,2.380611,0.0178
+"@TREND(""1996M01"")",0.000149,6.87E-05,2.174096,0.0304
+,,,,
+R-squared,0.104689,    Mean dependent var,,0.003192
+Adjusted R-squared,0.092149,    S.D. dependent var,,0.029073
+S.E. of regression,0.027701,    Akaike info criterion,,-4.318329
+Sum squared resid,0.273936,    Schwarz criterion,,-4.253959
+Log likelihood,789.7767,    Hannan-Quinn criter.,,-4.292742
+F-statistic,8.348811,    Durbin-Watson stat,,2.014915
+Prob(F-statistic),0.000000,,,
+,,,,

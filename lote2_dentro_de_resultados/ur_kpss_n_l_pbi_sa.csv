@@ -1,0 +1,39 @@
+Null Hypothesis: L_PBI_SA is stationary,,,,
+"Exogenous: Constant, Linear Trend",,,,
+Bandwidth: 15 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,,LM-Stat.
+,,,,
+Kwiatkowski-Phillips-Schmidt-Shin test statistic,,,, 0.409468
+Asymptotic critical values*:,,1% level,, 0.216000
+,,5% level,, 0.146000
+,,10% level,, 0.119000
+,,,,
+"*Kwiatkowski-Phillips-Schmidt-Shin (1992, Table 1) ",,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 0.006326
+HAC corrected variance (Bartlett kernel),,,, 0.080751
+,,,,
+,,,,
+,,,,
+KPSS Test Equation,,,,
+Dependent Variable: L_PBI_SA,,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample: 1996M01 2026M07,,,,
+Included observations: 367,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+C,4.108282,0.008309,494.4374,0.0000
+"@TREND(""1996M01"")",0.003490,3.93E-05,88.81482,0.0000
+,,,,
+R-squared,0.955774,    Mean dependent var,,4.746940
+Adjusted R-squared,0.955653,    S.D. dependent var,,0.378709
+S.E. of regression,0.079751,    Akaike info criterion,,-2.214368
+Sum squared resid,2.321510,    Schwarz criterion,,-2.193085
+Log likelihood,408.3365,    Hannan-Quinn criter.,,-2.205912
+F-statistic,7888.073,    Durbin-Watson stat,,0.131970
+Prob(F-statistic),0.000000,,,
+,,,,

@@ -1,0 +1,39 @@
+Null Hypothesis: D(L_TC) has a unit root,,,,
+Exogenous: Constant,,,,
+Bandwidth: 7 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,Adj. t-Stat,  Prob.*
+,,,,
+Phillips-Perron test statistic,,,-14.68648, 0.0000
+Test critical values:,1% level,,-3.448012,
+,5% level,,-2.869219,
+,10% level,,-2.570928,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 0.000147
+HAC corrected variance (Bartlett kernel),,,, 0.000173
+,,,,
+,,,,
+,,,,
+Phillips-Perron Test Equation,,,,
+"Dependent Variable: D(L_TC,2)",,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M02 2026M07,,,,
+Included observations: 366 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+D(L_TC(-1)),-0.719479,0.050269,-14.31249,0.0000
+C,0.000719,0.000639,1.126325,0.2608
+,,,,
+R-squared,0.360110,    Mean dependent var,,-3.27E-05
+Adjusted R-squared,0.358352,    S.D. dependent var,,0.015200
+S.E. of regression,0.012176,    Akaike info criterion,,-5.973282
+Sum squared resid,0.053963,    Schwarz criterion,,-5.951956
+Log likelihood,1095.111,    Hannan-Quinn criter.,,-5.964807
+F-statistic,204.8475,    Durbin-Watson stat,,2.001006
+Prob(F-statistic),0.000000,,,
+,,,,

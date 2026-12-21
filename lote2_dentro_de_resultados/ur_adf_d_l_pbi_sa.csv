@@ -1,0 +1,36 @@
+Null Hypothesis: D(L_PBI_SA) has a unit root,,,,
+Exogenous: Constant,,,,
+"Lag Length: 2 (Automatic - based on AIC, maxlag=16)",,,,
+,,,,
+,,,t-Statistic,  Prob.*
+,,,,
+Augmented Dickey-Fuller test statistic,,,-14.66558, 0.0000
+Test critical values:,1% level,,-3.448161,
+,5% level,,-2.869285,
+,10% level,,-2.570963,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Augmented Dickey-Fuller Test Equation,,,,
+"Dependent Variable: D(L_PBI_SA,2)",,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M05 2026M07,,,,
+Included observations: 363 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+D(L_PBI_SA(-1)),-1.384429,0.094400,-14.66558,0.0000
+"D(L_PBI_SA(-1),2)",0.398602,0.070691,5.638694,0.0000
+"D(L_PBI_SA(-2),2)",0.137956,0.052286,2.638511,0.0087
+C,0.004397,0.001491,2.949546,0.0034
+,,,,
+R-squared,0.526164,    Mean dependent var,,4.21E-05
+Adjusted R-squared,0.522204,    S.D. dependent var,,0.040272
+S.E. of regression,0.027837,    Akaike info criterion,,-4.313941
+Sum squared resid,0.278189,    Schwarz criterion,,-4.271028
+Log likelihood,786.9803,    Hannan-Quinn criter.,,-4.296883
+F-statistic,132.8820,    Durbin-Watson stat,,2.021453
+Prob(F-statistic),0.000000,,,
+,,,,

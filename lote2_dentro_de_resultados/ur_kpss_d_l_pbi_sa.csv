@@ -1,0 +1,37 @@
+Null Hypothesis: D(L_PBI_SA) is stationary,,,,
+Exogenous: Constant,,,,
+Bandwidth: 25 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,,LM-Stat.
+,,,,
+Kwiatkowski-Phillips-Schmidt-Shin test statistic,,,, 0.135362
+Asymptotic critical values*:,,1% level,, 0.739000
+,,5% level,, 0.463000
+,,10% level,, 0.347000
+,,,,
+"*Kwiatkowski-Phillips-Schmidt-Shin (1992, Table 1) ",,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 0.000837
+HAC corrected variance (Bartlett kernel),,,, 0.000189
+,,,,
+,,,,
+,,,,
+KPSS Test Equation,,,,
+Dependent Variable: D(L_PBI_SA),,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M02 2026M07,,,,
+Included observations: 366 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+C,0.003128,0.001514,2.065856,0.0395
+,,,,
+R-squared,0.000000,    Mean dependent var,,0.003128
+Adjusted R-squared,0.000000,    S.D. dependent var,,0.028970
+S.E. of regression,0.028970,    Akaike info criterion,,-4.242411
+Sum squared resid,0.306322,    Schwarz criterion,,-4.231748
+Log likelihood,777.3611,    Hannan-Quinn criter.,,-4.238173
+Durbin-Watson stat,1.918068,,,
+,,,,

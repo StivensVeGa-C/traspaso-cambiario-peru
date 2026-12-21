@@ -1,0 +1,35 @@
+Null Hypothesis: D(L_PIMP) has a unit root,,,,
+Exogenous: Constant,,,,
+"Lag Length: 1 (Automatic - based on AIC, maxlag=16)",,,,
+,,,,
+,,,t-Statistic,  Prob.*
+,,,,
+Augmented Dickey-Fuller test statistic,,,-8.751759, 0.0000
+Test critical values:,1% level,,-3.448111,
+,5% level,,-2.869263,
+,10% level,,-2.570952,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Augmented Dickey-Fuller Test Equation,,,,
+"Dependent Variable: D(L_PIMP,2)",,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M04 2026M07,,,,
+Included observations: 364 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+D(L_PIMP(-1)),-0.529134,0.060460,-8.751759,0.0000
+"D(L_PIMP(-1),2)",-0.245436,0.051000,-4.812502,0.0000
+C,0.000887,0.000838,1.058892,0.2904
+,,,,
+R-squared,0.389907,    Mean dependent var,,-8.21E-05
+Adjusted R-squared,0.386527,    S.D. dependent var,,0.020227
+S.E. of regression,0.015843,    Akaike info criterion,,-5.444024
+Sum squared resid,0.090606,    Schwarz criterion,,-5.411905
+Log likelihood,993.8124,    Hannan-Quinn criter.,,-5.431258
+F-statistic,115.3564,    Durbin-Watson stat,,2.004454
+Prob(F-statistic),0.000000,,,
+,,,,
