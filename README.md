@@ -20,7 +20,7 @@ Traspaso acumulado a 12 meses (entre corchetes, banda al 90 %):
 - Bai-Perron encuentra un quiebre en noviembre de 2002.
 - En 2021–22 el traspaso subió temporalmente, hasta 0.36 en la ventana móvil.
 
-## A partir de esto concluimos...
+## A partir de esto se concluye que...
 
 - **Regla práctica:** una depreciación de 10 % sube el IPC en unos 0.7 puntos porcentuales en un año, casi todo en los primeros tres meses. En precios al por mayor el efecto es de unos 1.5 puntos.
 - **Política monetaria:** con un traspaso bajo, el BCRP puede dejar que el tipo de cambio absorba choques moderados sin poner en riesgo la meta de inflación.
