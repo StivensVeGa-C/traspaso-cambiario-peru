@@ -1,6 +1,6 @@
 # Traspaso del tipo de cambio a precios en el Perú (1996–2026)
 
-Proyecto de macroeconometría. La pregunta es cuánto de una depreciación del sol pasa a la inflación y si eso cambió con las metas de inflación del BCRP (2002).
+Proyecto de macroeconometría. La pregunta que quiero responder es cuánto de una depreciación del sol pasa a la inflación y si eso cambió con las metas de inflación del BCRP (2002).
 
 Stivens Vega – Economía (UNAC) / Administración, Finanzas (UNMSM)
 
@@ -19,6 +19,15 @@ Traspaso acumulado a 12 meses (entre corchetes, banda al 90 %):
 - En el IPM la caída después de 2002 es clara. En el IPC también baja, pero la estimación previa a 2002 es imprecisa.
 - Bai-Perron encuentra un quiebre en noviembre de 2002.
 - En 2021–22 el traspaso subió temporalmente, hasta 0.36 en la ventana móvil.
+
+## A partir de esto concluimos...
+
+- **Regla práctica:** una depreciación de 10 % sube el IPC en unos 0.7 puntos porcentuales en un año, casi todo en los primeros tres meses. En precios al por mayor el efecto es de unos 1.5 puntos.
+- **Política monetaria:** con un traspaso bajo, el BCRP puede dejar que el tipo de cambio absorba choques moderados sin poner en riesgo la meta de inflación.
+- **Pero no es fijo:** en una depreciación grande y persistente, como la de 2021–22, el traspaso puede multiplicarse. Usar el promedio en esos casos subestima el efecto sobre la inflación.
+- **Empresas:** los costos mayoristas responden más y más rápido que los precios al consumidor, así que parte de la depreciación la absorben los márgenes de productores y comerciantes.
+- **Credibilidad:** la caída coincide con la adopción de metas de inflación. Mantener las expectativas ancladas es lo que sostiene un traspaso bajo.
+  
 
 ## Método
 
