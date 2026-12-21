@@ -1,0 +1,42 @@
+VAR Residual Normality Tests,,,,
+Orthogonalization: Cholesky (Lutkepohl),,,,
+Null Hypothesis: Residuals are multivariate normal,,,,
+Date: 12/19/26   Time: 00:06,,,,
+Sample: 1996M02 2001M12,,,,
+Included observations: 69,,,,
+,,,,
+,,,,
+Component,Skewness,Chi-sq,df,Prob.*
+,,,,
+1,-0.051024, 0.029940,1, 0.8626
+2,-0.294580, 0.997938,1, 0.3178
+3, 0.419680, 2.025510,1, 0.1547
+4, 0.212823, 0.520875,1, 0.4705
+5,-0.363753, 1.521635,1, 0.2174
+,,,,
+Joint,, 5.095898,5, 0.4043
+,,,,
+,,,,
+Component,Kurtosis,Chi-sq,df,Prob.
+,,,,
+1, 4.529436, 6.725126,1, 0.0095
+2, 3.954271, 2.618073,1, 0.1057
+3, 3.065616, 0.012378,1, 0.9114
+4, 2.608009, 0.441764,1, 0.5063
+5, 4.573824, 7.121151,1, 0.0076
+,,,,
+Joint,, 16.91849,5, 0.0047
+,,,,
+,,,,
+Component,Jarque-Bera,df,Prob.,
+,,,,
+1, 6.755066,2, 0.0341,
+2, 3.616011,2, 0.1640,
+3, 2.037888,2, 0.3610,
+4, 0.962640,2, 0.6180,
+5, 8.642786,2, 0.0133,
+,,,,
+Joint, 22.01439,10, 0.0150,
+,,,,
+*Approximate p-values do not account for coefficient,,,,
+        estimation,,,,

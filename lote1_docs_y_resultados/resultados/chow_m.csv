@@ -1,0 +1,9 @@
+Chow Breakpoint Test: 2002M01 ,,,,
+Null Hypothesis: No breaks at specified breakpoints,,,,
+Varying regressors: All equation variables,,,,
+Equation Sample: 1996M04 2019M12,,,,
+,,,,
+F-statistic,1.069125,,"Prob. F(14,257)",0.3861
+Log likelihood ratio,16.13311,,Prob. Chi-Square(14),0.3053
+Wald Statistic ,14.96775,,Prob. Chi-Square(14),0.3804
+,,,,

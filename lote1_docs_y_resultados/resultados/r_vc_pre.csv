@@ -1,0 +1,22 @@
+Roots of Characteristic Polynomial,
+Endogenous variables: DL_PIMP DL_PBI,
+        DL_TC DL_IPC D_TIB ,
+Exogenous variables: C,
+Lag specification: 1 2 ,
+Date: 12/19/26   Time: 00:06,
+,
+     Root,Modulus
+,
+ 0.819739, 0.819739
+-0.341174 - 0.384415i, 0.513979
+-0.341174 + 0.384415i, 0.513979
+ 0.011200 - 0.443786i, 0.443928
+ 0.011200 + 0.443786i, 0.443928
+-0.310697 - 0.216215i, 0.378525
+-0.310697 + 0.216215i, 0.378525
+ 0.119497 - 0.183116i, 0.218657
+ 0.119497 + 0.183116i, 0.218657
+-0.070669, 0.070669
+,
+ No root lies outside the unit circle.,
+ VAR satisfies the stability condition.,
