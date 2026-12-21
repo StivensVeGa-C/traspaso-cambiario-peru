@@ -1,0 +1,39 @@
+Null Hypothesis: D(L_IPM) has a unit root,,,,
+Exogenous: Constant,,,,
+Bandwidth: 3 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,Adj. t-Stat,  Prob.*
+,,,,
+Phillips-Perron test statistic,,,-10.63233, 0.0000
+Test critical values:,1% level,,-3.448012,
+,5% level,,-2.869219,
+,10% level,,-2.570928,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 2.23E-05
+HAC corrected variance (Bartlett kernel),,,, 2.18E-05
+,,,,
+,,,,
+,,,,
+Phillips-Perron Test Equation,,,,
+"Dependent Variable: D(L_IPM,2)",,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M02 2026M07,,,,
+Included observations: 366 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+D(L_IPM(-1)),-0.475181,0.044429,-10.69540,0.0000
+C,0.001134,0.000270,4.202257,0.0000
+,,,,
+R-squared,0.239117,    Mean dependent var,,-1.58E-05
+Adjusted R-squared,0.237027,    S.D. dependent var,,0.005421
+S.E. of regression,0.004735,    Akaike info criterion,,-7.862302
+Sum squared resid,0.008160,    Schwarz criterion,,-7.840976
+Log likelihood,1440.801,    Hannan-Quinn criter.,,-7.853827
+F-statistic,114.3916,    Durbin-Watson stat,,2.072659
+Prob(F-statistic),0.000000,,,
+,,,,

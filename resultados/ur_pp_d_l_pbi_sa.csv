@@ -1,0 +1,39 @@
+Null Hypothesis: D(L_PBI_SA) has a unit root,,,,
+Exogenous: Constant,,,,
+Bandwidth: 26 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,Adj. t-Stat,  Prob.*
+,,,,
+Phillips-Perron test statistic,,,-23.66889, 0.0000
+Test critical values:,1% level,,-3.448062,
+,5% level,,-2.869241,
+,10% level,,-2.570940,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 0.000838
+HAC corrected variance (Bartlett kernel),,,, 0.000171
+,,,,
+,,,,
+,,,,
+Phillips-Perron Test Equation,,,,
+"Dependent Variable: D(L_PBI_SA,2)",,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M03 2026M07,,,,
+Included observations: 365 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+D(L_PBI_SA(-1)),-0.959561,0.052463,-18.29009,0.0000
+C,0.003024,0.001528,1.979701,0.0485
+,,,,
+R-squared,0.479590,    Mean dependent var,,6.74E-05
+Adjusted R-squared,0.478157,    S.D. dependent var,,0.040176
+S.E. of regression,0.029023,    Akaike info criterion,,-4.236003
+Sum squared resid,0.305764,    Schwarz criterion,,-4.214634
+Log likelihood,775.0706,    Hannan-Quinn criter.,,-4.227511
+F-statistic,334.5273,    Durbin-Watson stat,,1.977283
+Prob(F-statistic),0.000000,,,
+,,,,

@@ -1,0 +1,51 @@
+Null Hypothesis: TIB has a unit root,,,,
+"Exogenous: Constant, Linear Trend",,,,
+"Lag Length: 16 (Automatic - based on AIC, maxlag=16)",,,,
+,,,,
+,,,t-Statistic,  Prob.*
+,,,,
+Augmented Dickey-Fuller test statistic,,,-1.979647, 0.6099
+Test critical values:,1% level,,-3.984420,
+,5% level,,-3.422679,
+,10% level,,-3.134227,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Augmented Dickey-Fuller Test Equation,,,,
+Dependent Variable: D(TIB),,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1997M05 2026M07,,,,
+Included observations: 351 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+TIB(-1),-0.054201,0.027379,-1.979647,0.0486
+D(TIB(-1)),-0.256977,0.058652,-4.381409,0.0000
+D(TIB(-2)),-0.152871,0.059671,-2.561882,0.0109
+D(TIB(-3)),-0.176055,0.058523,-3.008298,0.0028
+D(TIB(-4)),-0.222071,0.059002,-3.763774,0.0002
+D(TIB(-5)),-0.072488,0.059470,-1.218900,0.2237
+D(TIB(-6)),-0.022187,0.057883,-0.383306,0.7017
+D(TIB(-7)),0.207759,0.057138,3.636089,0.0003
+D(TIB(-8)),0.028640,0.058210,0.492012,0.6230
+D(TIB(-9)),0.003712,0.058227,0.063752,0.9492
+D(TIB(-10)),-0.089865,0.057532,-1.562010,0.1192
+D(TIB(-11)),-0.216621,0.057612,-3.759992,0.0002
+D(TIB(-12)),-0.073535,0.058495,-1.257102,0.2096
+D(TIB(-13)),-0.018719,0.056787,-0.329628,0.7419
+D(TIB(-14)),-0.188764,0.055395,-3.407592,0.0007
+D(TIB(-15)),-0.108753,0.055432,-1.961921,0.0506
+D(TIB(-16)),0.085838,0.052576,1.632653,0.1035
+C,0.261507,0.343915,0.760384,0.4476
+"@TREND(""1996M01"")",-0.000215,0.001134,-0.189884,0.8495
+,,,,
+R-squared,0.276546,    Mean dependent var,,-0.031665
+Adjusted R-squared,0.237322,    S.D. dependent var,,1.975905
+S.E. of regression,1.725586,    Akaike info criterion,,3.981621
+Sum squared resid,988.5788,    Schwarz criterion,,4.190610
+Log likelihood,-679.7745,    Hannan-Quinn criter.,,4.064797
+F-statistic,7.050530,    Durbin-Watson stat,,1.981692
+Prob(F-statistic),0.000000,,,
+,,,,

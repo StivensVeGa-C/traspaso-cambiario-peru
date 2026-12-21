@@ -1,0 +1,40 @@
+Null Hypothesis: L_PIMP has a unit root,,,,
+"Exogenous: Constant, Linear Trend",,,,
+Bandwidth: 11 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,Adj. t-Stat,  Prob.*
+,,,,
+Phillips-Perron test statistic,,,-1.925826, 0.6389
+Test critical values:,1% level,,-3.983331,
+,5% level,,-3.422150,
+,10% level,,-3.133914,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 0.000289
+HAC corrected variance (Bartlett kernel),,,, 0.000770
+,,,,
+,,,,
+,,,,
+Phillips-Perron Test Equation,,,,
+Dependent Variable: D(L_PIMP),,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M02 2026M07,,,,
+Included observations: 366 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+L_PIMP(-1),-0.007673,0.006409,-1.197281,0.2320
+C,0.033699,0.026843,1.255390,0.2101
+"@TREND(""1996M01"")",1.76E-05,1.64E-05,1.073815,0.2836
+,,,,
+R-squared,0.003956,    Mean dependent var,,0.001772
+Adjusted R-squared,-0.001532,    S.D. dependent var,,0.017049
+S.E. of regression,0.017062,    Akaike info criterion,,-5.295787
+Sum squared resid,0.105671,    Schwarz criterion,,-5.263799
+Log likelihood,972.1291,    Hannan-Quinn criter.,,-5.283076
+F-statistic,0.720850,    Durbin-Watson stat,,1.398490
+Prob(F-statistic),0.487033,,,
+,,,,

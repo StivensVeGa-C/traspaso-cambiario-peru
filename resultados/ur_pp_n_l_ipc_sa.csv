@@ -1,0 +1,40 @@
+Null Hypothesis: L_IPC_SA has a unit root,,,,
+"Exogenous: Constant, Linear Trend",,,,
+Bandwidth: 13 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,Adj. t-Stat,  Prob.*
+,,,,
+Phillips-Perron test statistic,,,-3.682113, 0.0247
+Test critical values:,1% level,,-3.983261,
+,5% level,,-3.422116,
+,10% level,,-3.133894,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 9.09E-06
+HAC corrected variance (Bartlett kernel),,,, 4.25E-05
+,,,,
+,,,,
+,,,,
+Phillips-Perron Test Equation,,,,
+Dependent Variable: D(L_IPC_SA),,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample: 1996M01 2026M07,,,,
+Included observations: 367,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+L_IPC_SA(-1),-0.023569,0.005730,-4.113240,0.0000
+C,0.093909,0.021996,4.269365,0.0000
+"@TREND(""1996M01"")",5.58E-05,1.44E-05,3.874727,0.0001
+,,,,
+R-squared,0.055222,    Mean dependent var,,0.002874
+Adjusted R-squared,0.050031,    S.D. dependent var,,0.003106
+S.E. of regression,0.003028,    Akaike info criterion,,-8.753861
+Sum squared resid,0.003337,    Schwarz criterion,,-8.721937
+Log likelihood,1609.334,    Hannan-Quinn criter.,,-8.741177
+F-statistic,10.63793,    Durbin-Watson stat,,1.082270
+Prob(F-statistic),0.000032,,,
+,,,,

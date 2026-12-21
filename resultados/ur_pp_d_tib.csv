@@ -1,0 +1,39 @@
+Null Hypothesis: D(TIB) has a unit root,,,,
+Exogenous: Constant,,,,
+Bandwidth: 95 (Newey-West automatic) using Bartlett kernel,,,,
+,,,,
+,,,Adj. t-Stat,  Prob.*
+,,,,
+Phillips-Perron test statistic,,,-43.56558, 0.0001
+Test critical values:,1% level,,-3.448012,
+,5% level,,-2.869219,
+,10% level,,-2.570928,
+,,,,
+*MacKinnon (1996) one-sided p-values.,,,,
+,,,,
+,,,,
+Residual variance (no correction),,,, 3.858277
+HAC corrected variance (Bartlett kernel),,,, 0.485519
+,,,,
+,,,,
+,,,,
+Phillips-Perron Test Equation,,,,
+"Dependent Variable: D(TIB,2)",,,,
+Method: Least Squares,,,,
+Date: 12/18/26   Time: 13:12,,,,
+Sample (adjusted): 1996M02 2026M07,,,,
+Included observations: 366 after adjustments,,,,
+,,,,
+Variable,Coefficient,Std. Error,t-Statistic,Prob.  
+,,,,
+D(TIB(-1)),-1.208409,0.051167,-23.61714,0.0000
+C,-0.028161,0.102959,-0.273521,0.7846
+,,,,
+R-squared,0.605107,    Mean dependent var,,-0.006258
+Adjusted R-squared,0.604022,    S.D. dependent var,,3.130050
+S.E. of regression,1.969639,    Akaike info criterion,,4.199027
+Sum squared resid,1412.129,    Schwarz criterion,,4.220353
+Log likelihood,-766.4219,    Hannan-Quinn criter.,,4.207501
+F-statistic,557.7692,    Durbin-Watson stat,,2.027163
+Prob(F-statistic),0.000000,,,
+,,,,
